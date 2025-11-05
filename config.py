@@ -1,0 +1,22 @@
+# MQTT Twitter-like Pub-Sub Configuration
+
+# MQTT Broker Configuration
+MQTT_BROKER_HOST = "test.mosquitto.org"
+MQTT_BROKER_PORT = 1883
+MQTT_KEEPALIVE = 60
+MQTT_QOS = 0
+
+# GUI Configuration
+WINDOW_WIDTH = 500
+WINDOW_HEIGHT = 400
+MESSAGE_HISTORY_LIMIT = 100
+
+# Message Configuration
+MAX_MESSAGE_LENGTH = 280
+MAX_USERNAME_LENGTH = 50
+MAX_HASHTAG_LENGTH = 50
+
+# Connection Configuration
+RECONNECT_DELAY_MIN = 1
+RECONNECT_DELAY_MAX = 60
+CONNECTION_TIMEOUT = 10
